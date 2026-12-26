@@ -2,7 +2,7 @@
 
 安排 Telegram 客服值班时，除了看人数，还要知道谁负责接手。选择日期和班次，填入 1 至 3 人的需求，表格会计算已排人数和缺口，提醒你检查主值缺失、重复排人和重复班次。
 
-**[下载 Excel 表格](https://github.com/mbotj/krg-bot-support-roster/raw/refs/heads/main/roster.xlsx)**　[查看全能机器人功能与套餐](https://krgbot.com/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_toolkits&utm_content=roster)　[打开操作指南](https://krgbot.com/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_toolkits&utm_content=roster#guide)
+**[下载 Excel 表格](https://github.com/mbotj/krg-bot-support-roster/raw/refs/heads/main/roster.xlsx)**　[查看全能机器人功能与套餐](https://krgbot.com/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_toolkits&utm_content=roster)　[打开操作指南](https://krgbot.com/bots/support/guide)
 
 ## 排一周的班
 
@@ -25,6 +25,10 @@
 - 接班人能否按短号找到正确会话并复述下一步？不要通过可能转发给客户的消息传递内部交接记录。
 
 排班表不会给成员授权或发送通知。只在团队内部保存填写后的文件。
+
+## 结合 KRG BOT 操作指南复核
+
+[核对客服日常操作](https://krgbot.com/bots/support/guide#support-daily-guide)　·　[查看客服接待说明](https://krgbot.com/bots/support/guide#docs-support)
 
 ## 相关入口
 
